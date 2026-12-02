@@ -48,7 +48,7 @@ Hope to see you there!"
   address: 50 Kenny Pl, Saddle Brook, NJ 07663
   audience: Adults (18+)
   organizer_name: Fun & Games MeetUp
-  organizer_url: https://www.meetup.com/fun-and-games-meetup-tenafly-northern-new-jersey-nj/events/
+  organizer_url: https://www.meetup.com/fun-and-games-meetup-tenafly-northern-new-jersey-nj/events
   description: We like to start the first game by 2.45 and depending on the group size we’ll have multiple games. The event hosts will bring games but you are welcome to bring your favorite board games too!  There’s parking on all sides of the building. Where we play in the hotel depends on the space given to us by the hotel event staff. We, usually, play on the 12th floor of the hotel at their Sky Restaurant & Bar BUT sometimes we are on the 2nd floor. When in doubt, stay in the lobby and wait for the event host to comment where exactly we are playing. Please RSVP by each Sunday afternoon (and/or have it updated since it helps us with the tables and picking the right games).
 
 - state: nj
@@ -61,7 +61,7 @@ Hope to see you there!"
   address: 197 Boulevard, Hasbrouck Heights, NJ 07604
   audience: Adults (18+), unless parent present
   organizer_name: North Jersey Geeks & Nerds
-  organizer_url: https://www.meetup.com/northjerseygeeksandnerds/events/
+  organizer_url: https://www.meetup.com/northjerseygeeksandnerds/events
   description: Come out for fun games, good people, and great food! We're located at Bella Pizza on Boulevard in Hasbrouck Heights. We use the tables on the left hand side right after you get through the door. We play everything, including games like Skyjo, Five Crowns, Cover Your Assets, Ticket to Ride, and more. We welcome people of all experience levels and all ages. There is always someone willing to teach and always plenty of games to play. We can even offer food suggestions since, at this point, we've had most everything on the menu. If you have a new game you've been meaning to try out, a social game that will leave everyone in stitches, a cerebral game where only the most crafty will survive, or just an old favorite you want to share with the group, please bring it out, we can easily make time. We look forward to having you join our little slice of heaven!
 
 - state: nj
@@ -74,7 +74,7 @@ Hope to see you there!"
   address: 197 Boulevard, Hasbrouck Heights, NJ 07604
   audience: Adults (18+), unless parent present
   organizer_name: North Jersey Geeks & Nerds
-  organizer_url: https://www.meetup.com/northjerseygeeksandnerds/events/
+  organizer_url: https://www.meetup.com/northjerseygeeksandnerds/events
   description: Come out for fun games, good people, and great food! We're located at Bella Pizza on Boulevard in Hasbrouck Heights. We use the tables on the left hand side right after you get through the door. We play everything, including games like Skyjo, Five Crowns, Cover Your Assets, Ticket to Ride, and more. We welcome people of all experience levels and all ages. There is always someone willing to teach and always plenty of games to play. We can even offer food suggestions since, at this point, we've had most everything on the menu. If you have a new game you've been meaning to try out, a social game that will leave everyone in stitches, a cerebral game where only the most crafty will survive, or just an old favorite you want to share with the group, please bring it out, we can easily make time. We look forward to having you join our little slice of heaven!
 
 - state: nj
@@ -100,7 +100,7 @@ Hope to see you there!"
   address: "59 US-130, Bordentown, NJ 08620"
   audience: Family Friendly
   organizer_name: The Wargamers Guild
-  organizer_url: https://www.thewargamersguild.com/service/socialmedia/
+  organizer_url: https://www.thewargamersguild.com/service/socialmedia
   description: Come play board games every Thursday at The Wargamers Guild! Free to play! Use a game from our demo library or bring your own from home.
 
 - state: nj
@@ -113,7 +113,7 @@ Hope to see you there!"
   address: 10 W Maple Ave, Merchantville, NJ 08109
   audience: Family Friendly (13+)
   organizer_name: Gamers of the Cherry Hill Area (GOTCHA)
-  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events/
+  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events
   description: Whether you're new to board games or a veteran, all are welcome. Kids, families, adults, seniors. Everyone has a place at the table. We will host in our Hearth Room in a temperature controlled room. If we need a bigger space we have a large gym to host and a few rooms near by, should they become needed. In the event we are not able to use the Hearth Room, we will be on the top floor. Please use the back entrance connected to the church parking lot. The church's front doors will not be open. Do not let the stairs scare you, this event is handicap accessible. We have an elevator that can get you to where the event is being held. The church is allowing us to use this space for free. There will be no evangelism at the event. If you have any issues or concerns, Amanda is always available to speak with. Everyone is welcome. No alcohol is permitted on site. Anyone under 16 requires adult supervision. Foul language may be used by members and some games have themes that may not be suitable for children. Seating at some events are limited, so please RSVP in advance and if your plans change then change your RSVP.
 
 - state: nj
@@ -126,7 +126,7 @@ Hope to see you there!"
   address: 2303 E Evesham Rd, Voorhees Township, NJ 08043
   audience: Family Friendly (13+)
   organizer_name: Gamers of the Cherry Hill Area (GOTCHA)
-  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events/
+  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events
   description: Join us on the third Saturday of each month for an evening of games & friendship. Bring a game or two or your favorite snack—or just come and see what the othets brought. Anyone under 16 requires adult supervision. Foul language may be used by members and some games have themes that may not be suitable for children. Seating at some events are limited, so please RSVP in advance and if your plans change then change your RSVP.
 
 - state: nj
@@ -152,7 +152,7 @@ Hope to see you there!"
   address: Mr. E's Game World, 18 Cross Keys Rd., Berlin, NJ 09009
   audience: Family Friendly (13+)
   organizer_name: Mr. E's Game World
-  organizer_url: https://www.mresgameworld.com/
+  organizer_url: https://www.mresgameworld.com
   image_url: https://drive.google.com/thumbnail?id=1u7Zpbo030HaofZLXksWy1GJ4-lYnrkQZ&sz=w1000
   image_alt: Event banner
   description: Weekly Board Game Night! FREE to play! All welcome. Play games from our demo shelves, bring your own, or see what others have to play. Message us on Facebook with questions.
@@ -167,7 +167,7 @@ Hope to see you there!"
   address: 624 Bloomfield Ave, Verona, NJ 07044
   audience: Adults (21+)
   organizer_name: Board Game Night At Verona Inn Meetup Group
-  organizer_url: https://www.meetup.com/board-game-night-at-verona-inn/events/
+  organizer_url: https://www.meetup.com/board-game-night-at-verona-inn/events
   description: "We will be meeting up to organize games starting at 7:30, with food and drinks available courtesy of our host! You can play any game provided by hosts or bring your own! If you do not have a friend group to play games, hosts will organize you into pods with other people who need players. There are no dues. See more information and ground rules on the Meetup page."
 
 - state: nj
@@ -180,7 +180,7 @@ Hope to see you there!"
   address: 555A Pompton Ave, Cedar Grove, NJ 07009
   audience: Adults (18+)
   organizer_name: Jersey Association of Gamers (JAG)
-  organizer_url: https://www.meetup.com/jag-jersey-association-of-gamers/events/
+  organizer_url: https://www.meetup.com/jag-jersey-association-of-gamers/events
   description: Jersey Association of Gamers (JAG) is a group of adults who get together twice a month to play board games including “euros”, war games, and “ameritrash”. Our meetings are held at Time Warp Comics in Cedar Grove, NJ. Game play usually starts soon after noon with a second round of gaming starting in the midafternoon. During the fall of every year we ask members who attend meetings regularly to contribute ($20) to cover the cost of JAG’s Meetup group subscription.
 
 - state: nj
@@ -235,10 +235,10 @@ Hope to see you there!"
   organizer_url: https://events.eopl.org/calendar?cid=19881
   image_url: https://drive.google.com/thumbnail?id=1rvPTQWYP17GTcsx8vDpzGy1gh8iteigf&sz=w1000
   image_alt: Event banner
-  description: "EOPL hosts a monthly game day. This is a casual social get together. 
+  description: "EOPL hosts a monthly game day. This is a casual social get together.
 Test your skills at trick taking card games, TTRPGs, or a collaborative cozy board game. Improve your expertise, make new friends, and have a fun afternoon with family or friends. This is a free adult program. 18+. Registration required.
 Games we've played: Taco, cat, goat, cheese, pizza; Beat the heat; Flip 7; Blank Slate; Hues and Cues; Wingspan; King of Tokyo; Between two cities; The Red Dragon Inn; Flamecraft; Sequence.
-See a full list of games the library owns, and games that our librarian owns (and can bring in to play): <a href=\"https://docs.google.com/spreadsheets/d/1bAWkSpPra34opvde_J5fg1_JCbwQ2ORbzO2PoxwC500/edit?usp=sharing\" target=\"_blank\" aria-label=\"Events\">EOPL Game Collection</a> 
+See a full list of games the library owns, and games that our librarian owns (and can bring in to play): <a href=\"https://docs.google.com/spreadsheets/d/1bAWkSpPra34opvde_J5fg1_JCbwQ2ORbzO2PoxwC500/edit?usp=sharing\" target=\"_blank\" aria-label=\"Events\">EOPL Game Collection</a>
 The library provides chips and cookies, but you are welcome to bring in your own snacks."
 
 - state: nj
@@ -251,7 +251,7 @@ The library provides chips and cookies, but you are welcome to bring in your own
   address: 164 S Broad St, Woodbury, NJ 08096
   audience: Family Friendly (13+)
   organizer_name: Gamers of the Cherry Hill Area (GOTCHA)
-  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events/
+  organizer_url: https://www.meetup.com/gamersofthecherryhillarea/events
   description: Please sign up if you plan to attend as we try to plan our gaming to prevent late arrivals from having to spectate a game before playing. If you have questions look for Kyt, Jerry, or Don. Play something you like, play something old, play something new, meet other gamers, have some laughs. Group (and location) are LGBTQ+ friendly. We generally play 'modern' style board games. This includes both Eurogames and Amerithrash board games. But there are plenty of nostalgia games available as well if you can find some players. Feel free to bring some games and group up with other attendees. You can list what you'd like to play or bring in the comments section of our Meetup Group. Feel free to bring some longer games. We meet at Polsky's Corner (The Nerd Mall). Parking is available across the street in the Police parking lot (It is public) and on the street itself. Anyone under 16 requires adult supervision. Foul language may be used by members and some games have themes that may not be suitable for children. Seating at some events are limited, so please RSVP in advance and if your plans change then change your RSVP.
 
 - state: nj
@@ -277,7 +277,7 @@ The library provides chips and cookies, but you are welcome to bring in your own
   address: "325 US-202, Flemington, NJ 08822"
   audience: Check with Organizer
   organizer_name: It Happens! Meetup Group
-  organizer_url: https://www.meetup.com/it-happens/events/
+  organizer_url: https://www.meetup.com/it-happens/events
   description: "*** We ask that only those that are fully immunized against Covid-19 join us. ***
 We will use a few of the tables at the Panera to play some board games! I will bring some of my favorite games to teach or play and if you have a favorite bring it along! We will start with a larger group game and then we may split off into smaller games as the night goes on. Since this meet up will be taking place at a Panera, please respect their rules and please consider purchasing either a meal or beverage so we will be welcome for future meet ups! I look forward to seeing you all their!"
 
@@ -291,7 +291,7 @@ We will use a few of the tables at the Panera to play some board games! I will b
   address: 510 Nassau Park Blvd, Princeton, NJ 08540
   audience: Check with Organizer
   organizer_name: Princeton Board Games on the Casual
-  organizer_url: https://www.meetup.com/princetonbgc/events/
+  organizer_url: https://www.meetup.com/princetonbgc/events
   description: "The drinks are good, the tables are big and empty, and the people are friendly. You're welcome to bring your own game or join one on someone else's, we always have plenty. If you're a veteran gamer, you'll find plenty of company. If you're brand new or just want to expand your horizons, you'll find that everyone is excited to include and teach new players. If you're not sure where to start, look for me, Scott, or Jess, and we can help you find a game we think you'll enjoy. We usually have about 25-35 people each week, so there's always a game looking for a new player! PLEASE NOTE: We do not meet when Panera is Closed (i.e. Christmas, New Years, etc.) Always check our Meetup Page for the official event."
 
 - state: nj
@@ -304,7 +304,7 @@ We will use a few of the tables at the Panera to play some board games! I will b
   address: 3320 US Highway, 1 Quakerbridge Mall Unit 256, Lawrenceville, NJ 08648
   audience: Family Friendly
   organizer_name: Round 2 Gaming
-  organizer_url: https://round2gaming.com/event-calendar/
+  organizer_url: https://round2gaming.com/event-calendar
   description: Spend time with your family and friends playing board games at Round 2 Gaming!  Use any of our demo games in the store or bring your own!  The event is Free and we have plenty of games for all ages.
 
 - state: nj
@@ -371,7 +371,7 @@ We will use a few of the tables at the Panera to play some board games! I will b
   address: 110 Kingston Ln, Monmouth Junction, NJ 08852
   audience: Adults (18+)
   organizer_name: Fantastic Happenings Meetup Group
-  organizer_url: https://www.meetup.com/fantastic-happenings/events/
+  organizer_url: https://www.meetup.com/fantastic-happenings/events
   description: "The South Brunswick Library has a selection of games and staff members bring some of their own to share. Feel free to bring your favorite games or play one of ours. Learn new games or enjoy getting to play with real, actual people! We should be in our small meeting room (1A/1B), located to the right of the Borrower Services desk, however look for a sign just in case we have to change rooms. No registration is required but space is limited and will be given on a first come, first served basis. If parking is an issue, please feel free to park at the Municipal Lot nearby. Information is also available on the <a href=\"https://sbpl.libnet.info/events?n=30&r=days\" target=\"_blank\" aria-label=\"Events\">South Brunswick Public Library Calendar</a>."
 
 - state: nj
@@ -410,7 +410,7 @@ We will use a few of the tables at the Panera to play some board games! I will b
   address: 89 Morris St, New Brunswick, NJ 08901
   audience: Check with Organizer
   organizer_name: Glitch Arcade NJ Tabletop Collective
-  organizer_url: https://www.meetup.com/glitcharcadenj/events/
+  organizer_url: https://www.meetup.com/glitcharcadenj/events
   description: "We are a diverse community of gamers passionate about Board Gaming, Tabletop Gaming, Social Events, and more. We welcome all individuals from all walks of life, and are very accommodating for newcomers, people new to board games, or people wanting to check us out. This is a relaxed, drop-in community event focused on playing games, meeting people, and having a good time — no experience required. We bring a curated selection of modern board games, party games, and approachable strategy games. Whether you’re brand new to tabletop games or a seasoned player, there’s always something you can jump into. Our hosts are happy to teach rules and help match people to games. Come solo, bring friends, or just stop by to hang out. There’s no cost to attend — just show up, grab a seat, and play. Food and Drink also available on site before 8pm."
 
 - state: nj
@@ -423,7 +423,7 @@ We will use a few of the tables at the Panera to play some board games! I will b
   address: 45 Lafayette Rd, Fords, NJ 08863
   audience: Family Friendly
   organizer_name: Boardgames NJ Meetup Group
-  organizer_url: https://www.meetup.com/boardgamesnj/events/
+  organizer_url: https://www.meetup.com/boardgamesnj/events
   description: "RSVP REQUIRED!!!
 Game players under the age of 18 must be accompanied by an adult!
 New members must fill out a profile when applying to Boardgames NJ
@@ -458,7 +458,7 @@ Command of Nature (for 2-4 players, ages 10+), Mariposas (for 2-5 players, ages 
   address: 229 Gatzmer Ave., Jamesburg, NJ 08831
   audience: Adults (18+)
   organizer_name: Jamesburg Public Library
-  organizer_url: https://jamesburglibrary.events.mylibrary.digital/
+  organizer_url: https://jamesburglibrary.events.mylibrary.digital
   description: Game night is for adults who want to play a tabletop board game and engage with other members of the community.  Bring your own game or pick from our selection.  We highlight game publishers, and you may have an opportunity to enter to win your own board game bundle.
 
 - state: nj
@@ -471,7 +471,7 @@ Command of Nature (for 2-4 players, ages 10+), Mariposas (for 2-5 players, ages 
   address: 3455 W Bangs Ave, Neptune City, NJ 07753
   audience: Family Friendly
   organizer_name: Boardgames NJ Meetup Group
-  organizer_url: https://www.meetup.com/boardgamesnj/events/
+  organizer_url: https://www.meetup.com/boardgamesnj/events
   description: Todd has arranged for space in the Holy Innocents Spiritual center for a gathering of gamers, and has kindly welcomed Boardgames NJ to join in the fun. End time is flexible, and feel free to arrive anytime after 5 pm. If you'd like to bring some yummies to share, please do! Pizza will be available. A donation box will be available to help buy pizza for the next one! Come one, come all!
 
 - state: nj
@@ -525,7 +525,7 @@ Command of Nature (for 2-4 players, ages 10+), Mariposas (for 2-5 players, ages 
   address: Hyatt House Morristown, 194 Park Ave, Morristown, NJ 07960, USA
   audience: Adults (18+)
   organizer_name: The Tipsy Meeple
-  organizer_url: https://www.meetup.com/thetipsymeeple/events/
+  organizer_url: https://www.meetup.com/thetipsymeeple/events
   description: "Whether you're looking for something new and different, or you're a seasoned gamer, you'll find a friendly and welcoming bunch of friends to game with. We bring some of our games but feel free to bring your favorites, or, learn one of ours! Don't be shy about learning new games either, everyone is more than willing to teach new players! We encourage everyone to stay home if you are feeling ill and do your best to protect your fellow gamers. We want to make sure that everyone is safe, healthy, and included so please be respectful of your fellow players. <br><br>OVERVIEW BY NEW ATTENDEES:<br> A wide collections of games were being played by 40+ people across at least a dozen tables.  FREE PARKING! The location appeared to have paid parking, but the host confirmed it was only for overnight guests."
 
 - state: nj
@@ -551,7 +551,7 @@ Command of Nature (for 2-4 players, ages 10+), Mariposas (for 2-5 players, ages 
   address: "680 NJ-3, Clifton, NJ 07012"
   audience: Check with Organizer
   organizer_name: Fun & Games MeetUp Group
-  organizer_url: https://www.meetup.com/fun-and-games-meetup-tenafly-northern-new-jersey-nj/events/
+  organizer_url: https://www.meetup.com/fun-and-games-meetup-tenafly-northern-new-jersey-nj/events
   description: Visit organizer's website for more information.
 
 - state: nj
@@ -564,7 +564,7 @@ Command of Nature (for 2-4 players, ages 10+), Mariposas (for 2-5 players, ages 
   address: ShopRite of Branchburg, 3166 U.S. 22, Branchburg, NJ 08876
   audience: Family Friendly
   organizer_name: Boardgames NJ Meetup Group
-  organizer_url: https://www.meetup.com/boardgamesnj/events/
+  organizer_url: https://www.meetup.com/boardgamesnj/events
   description: "Game players under the age of 18 must be accompanied by an adult!
 New members must fill out a profile when applying to Boardgames NJ
 
@@ -773,7 +773,7 @@ Join the <a href=\"https://discord.gg/7HY3nbcttd\" target=\"_blank\" aria-label=
   address: 480 Middlesex Avenue, Metuchen, NJ 08840
   audience: Family Friendly (13+)
   organizer_name: Metuchen Public Library
-  organizer_url: https://www.metuchenlibrary.org/event-calendar/categories/adults/
+  organizer_url: https://www.metuchenlibrary.org/event-calendar/categories/adults
   description: Join fellow board game enthusiasts in the community to play a variety of games. Attendees are encouraged to bring their own board games! Adults and teens are welcome. Registration not required.
 
 - state: nj
@@ -786,7 +786,7 @@ Join the <a href=\"https://discord.gg/7HY3nbcttd\" target=\"_blank\" aria-label=
   address: 9 Van Doren St., Plainsboro, NJ 08536
   audience: Family Friendly
   organizer_name: Plainsboro Public Library
-  organizer_url: https://plainsborolibrary.events.mylibrary.digital/
+  organizer_url: https://plainsborolibrary.events.mylibrary.digital
   description: We welcome you to enjoy an evening of playing tabletop and strategy games with light snacks. The library will provide several games, or you're welcome to bring your own. Join as individuals or groups. All ages are welcome. Please register for each event either with your library account or as guest.
 
 - state: nj
@@ -850,11 +850,11 @@ Feel free to bring a game of your own or play what other members have brought. W
   county: morris
   enabled: true
   id: highlanderGames
-  title: "Weekly Board Game Meet-Up @ Highlander Game Lounge"
+  title: "Board Game Meet-Up @ Highlander Game Lounge"
   frequency: THURSDAY, Weekly
   time: "7:00PM - 10:30PM"
   address: 123 Boonton Ave, Boonton, NJ 07005
   audience: Family Friendly
   organizer_name: Highlander Games
-  organizer_url: https://www.highlandergamesnj.com/
-  description: "Join us every Thursday for our Casual Board Game Meet-Up. Bring your own, join in another, or select something from our vast Game Library. Arrive promptly as games start at 7:00pm as Games get started and being late can mean being less likely to join a game."
+  organizer_url: https://www.highlandergamesnj.com
+  description: "Join us for our Casual Board Game Meet-Up. Bring your own, join in another, or select something from our vast Game Library. Arrive promptly as games start at 7:00pm as Games get started and being late can mean being less likely to join a game."
