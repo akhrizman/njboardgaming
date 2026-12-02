@@ -845,3 +845,16 @@ There is no fee to participate, but we do encourage attendees to make a purchase
 The Vibe: Fun, inclusive, and social.
 The Perks: The WML Gold Bar is open during our sessions, so you can enjoy a drink while you play. (Make sure to tip our awesome bartenders!)
 Feel free to bring a game of your own or play what other members have brought. We also usually have snacks!"
+
+- state: nj
+  county: morris
+  enabled: true
+  id: highlanderGames
+  title: "Weekly Board Game Meet-Up @ Highlander Game Lounge"
+  frequency: THURSDAY, Weekly
+  time: "7:00PM - 10:30PM"
+  address: 123 Boonton Ave, Boonton, NJ 07005
+  audience: Family Friendly
+  organizer_name: Highlander Games
+  organizer_url: https://www.highlandergamesnj.com/
+  description: "Join us every Thursday for our Casual Board Game Meet-Up. Bring your own, join in another, or select something from our vast Game Library. Arrive promptly as games start at 7:00pm as Games get started and being late can mean being less likely to join a game."
