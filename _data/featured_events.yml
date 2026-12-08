@@ -873,7 +873,7 @@ Feel free to bring a game of your own or play what other members have brought. W
   description: Join us for Wednesday Board Game Nights and enjoy FREE board game rentals from our curated library of 40+ tabletop games—from classic strategy to modern favorites. Phones down. Connections up. Bring your friends, grab a drink, and let the good times roll.  No experience needed—just good vibes and a little friendly competition!
 
 - state: nj
-  county: cape may
+  county: capemay
   enabled: true
   id: capeMayCourtHouse
   title: Adult Game Night @ Cape May Court House Library
