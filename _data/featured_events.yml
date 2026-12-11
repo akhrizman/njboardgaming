@@ -884,3 +884,16 @@ Feel free to bring a game of your own or play what other members have brought. W
   organizer_name: Cape May County Library System
   organizer_url: https://cmcl.org/events?d=2026-12-03&a=18+or+older&t=%255B%2522Entertainment%2522%255D&l=Cape+May+Court+House&r=thismonth
   description: Join us every Thursday night at the Court House Library for Adult Game Night! Come learn a new board game or bring one that you'd like to share! No registration required.
+
+- state: nj
+  county: burlington
+  enabled: true
+  id: novelRealm
+  title: Table Top Night @ The Novel Realm
+  frequency: 2nd, 4th, & 5th THURSDAY, Monthly
+  time: "5:00PM - 9:00PM"
+  address: "2885 Route 206 Building #2 Columbus, NJ 08022"
+  audience: Family Friendly (16+)
+  organizer_name: The Novel Realm
+  organizer_url: https://www.thenovelrealm.com/events
+  description: Table Top Thursday at The Novel Realm. Plenty of Tables and comfy chairs! A 300+ Boardgame library!
